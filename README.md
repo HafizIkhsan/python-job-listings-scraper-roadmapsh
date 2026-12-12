@@ -1,6 +1,6 @@
 # Python Job Listing Scraper
 
-This project is part of my learning journey through [Roadmap.sh](https://roadmap.sh/projects?g=data-analyst), specifically within the Data Analyst path. In this project, I built a Python scraper to collect job listing data from the practice website Fake Python Jobs.
+This project is part of my learning journey through [Roadmap.sh](https://roadmap.sh/projects/job-listings-scraper), specifically within the Data Analyst path. In this project, I built a Python scraper to collect job listing data from the practice website Fake Python Jobs.
 
 The scraper extracts the job title, company name, location, and detail page URL for each listing, then saves the results to a CSV file for use in the next stage of data analysis.
 
